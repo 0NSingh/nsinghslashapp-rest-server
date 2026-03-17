@@ -1,0 +1,29 @@
+{
+  "name": "restserver",
+  "version": "1.0.0",
+  "description": "this is a chat server for existing firstchatapp",
+  "main": "index.js",
+  "author": "nimritsingh377@gmail.com",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "scripts": {
+    "start": "nodemon --watch 'src/**/*.ts' --exec 'node --loader ts-node/esm' ./src/index.ts"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.5.0",
+    "@types/swagger-jsdoc": "^6.0.4",
+    "@types/swagger-ui-express": "^4.1.8",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

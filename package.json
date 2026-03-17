@@ -1,7 +1,7 @@
 {
-  "name": "restserver",
+  "name": "nsinghslashapp-rest-server",
   "version": "1.0.0",
-  "description": "this is a chat server for existing firstchatapp",
+  "description": "this is a chat server for existing nsingh-slash-app",
   "main": "index.js",
   "author": "nimritsingh377@gmail.com",
   "license": "MIT",
